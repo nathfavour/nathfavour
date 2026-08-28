@@ -10,9 +10,13 @@
   <strong>I design and build autonomous agent systems, cryptographic payment rails, and private-first software suites. Driven by systems-level engineering and applied mathematics.</strong>
 </p>
 
+---
+
+## Sponsor
+
 <p align="center">
   <a href="https://www.kylrix.space/sponsor" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on Kylrix" />
+    <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" />
   </a>
 </p>
 
@@ -61,22 +65,6 @@
 
 ---
 
-## 💖 Sponsor & Support
-
-Support ongoing open-source R&D, autonomous agent systems, and sovereign local-first software:
-
-<p align="center">
-  <a href="https://www.kylrix.space/sponsor" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Sponsor_via_Kylrix-%E2%9D%A4-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor via Kylrix" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Instant Lightning Zaps, Multi-Chain Crypto (BlockBee), and On-Profile Sovereign Badges.</sub>
-</p>
-
----
-
 ## 📈 GitHub Insights
 
 <p align="center">
@@ -90,7 +78,7 @@ Support ongoing open-source R&D, autonomous agent systems, and sovereign local-f
 
 <p align="center">
   <img width="48%" src="https://streak-stats.demolab.com?user=nathfavour&theme=vue-dark" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=nathfavour&show_icons=true&count_private=true&theme=vue-dark" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/cards?username=nathfavour&show_icons=true&count_private=true&theme=vue-dark" />
 </p>
 
 <p align="center">
