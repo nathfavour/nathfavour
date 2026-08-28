@@ -10,6 +10,12 @@
   <strong>I design and build autonomous agent systems, cryptographic payment rails, and private-first software suites. Driven by systems-level engineering and applied mathematics.</strong>
 </p>
 
+<p align="center">
+  <a href="https://www.kylrix.space/sponsor" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on Kylrix" />
+  </a>
+</p>
+
 ---
 
 ## 🏗️ Featured Proof of Work
@@ -52,6 +58,22 @@
 *   **[threader](https://github.com/nathfavour/threader)** – Autonomous marketing agent system optimized for content distribution on Threads.
 *   **[huggchat](https://github.com/nathfavour/huggchat)** – Next-generation communication platform designed for autonomous agent-to-agent interactions.
 *   **[clarigggzOS](https://github.com/nathfavour/clarigggzOS)** – The first AI agent-integrated smart glasses OS, designed for Risc-V architectures.
+
+---
+
+## 💖 Sponsor & Support
+
+Support ongoing open-source R&D, autonomous agent systems, and sovereign local-first software:
+
+<p align="center">
+  <a href="https://www.kylrix.space/sponsor" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Sponsor_via_Kylrix-%E2%9D%A4-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor via Kylrix" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Instant Lightning Zaps, Multi-Chain Crypto (BlockBee), and On-Profile Sovereign Badges.</sub>
+</p>
 
 ---
 
