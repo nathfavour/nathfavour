@@ -42,7 +42,7 @@
 *   **[vibeauracle](https://github.com/nathfavour/vibeauracle)** – A distributed engineering oracle bridging AI reasoning with local system telemetry.
 *   **[autocommiter](https://github.com/nathfavour/autocommiter)** – AI-powered semantic git commit generator, with a high-performance port in Go at **[autocommiter.go](https://github.com/nathfavour/autocommiter.go)**.
 *   **[vish](https://github.com/nathfavour/vish)** – A custom shell environment optimized for "vibe coding," streamlining the interface between the terminal and AI-assisted development.
-*   **[vibetype](https://github.com/nathfavour/vibetype)** – A Go-native performance benchmarking suite for measuring interaction speed and accuracy for both humans and AI agents.
+*   **[vibetype](https://github.com/nathfavour/vibetype)** – Open source tech centric social media platform built on nostr. Say what’s up. Get zapped.
 
 ### 🛡️ Privacy, Security & Blockchain Infrastructure
 *   **[shadowprism](https://github.com/nathfavour/shadowprism)** – A polyglot privacy sidecar and AI agent that aggregates Solana’s top privacy protocols into a unified, agentic interface.
@@ -54,6 +54,7 @@
 *   **[zDNS](https://github.com/nathfavour/zDNS)** – Networking R&D implementing private, DNS-based device discovery for zero-trust environments.
 *   **[privibase](https://github.com/nathfavour/privibase)** – A self-hostable, Web3-native backend-as-a-service providing a decentralized and private alternative to legacy cloud infrastructures.
 *   **[gobackhome](https://github.com/nathfavour/gobackhome)** – A self-hostable, modern backend-as-a-service (BaaS) and dashboard (**[Gobackhomeui](https://github.com/nathfavour/Gobackhomeui)**) designed to be the only backend you need.
+*   **[zup](https://github.com/nathfavour/zup)** – A self-hostable, modern backend-as-a-service (BaaS) and dashboard (**[Gobackhomeui](https://github.com/nathfavour/Gobackhomeui)**) designed to be the only backend you need.
 
 ### 🤖 Specialized AI & Media Systems
 *   **[LingoLens](https://github.com/nathfavour/LingoLens)** – Audio intelligence system designed to detect and analyze accents directly from audio streams.
