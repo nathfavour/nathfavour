@@ -1,68 +1,40 @@
 # Hi 👋, I'm nathfavour.
 
 <p align="center">
-  <a href="https://github.com/nathfavour">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Quicksand&color=%23F50B58&center=true&vCenter=true&width=500&height=50&lines=Full-Stack+Engineer;AI%2C+Cybersecurity%2C+%26+Blockchain+Architect;Building+Autonomous+Agent+Systems;Applied+Mathematics+%26+Systems+Engineering" alt="Typing SVG" />
-  </a>
+  <strong>Systems-level software engineer building local-first tools, autonomous agent infrastructure, and cryptographic payment rails.</strong>
 </p>
 
 <p align="center">
-  <strong>I design and build autonomous agent systems, cryptographic payment rails, and private-first software suites. Driven by systems-level engineering and applied mathematics.</strong>
-</p>
-
----
-
-## Sponsor
-
-<p align="center">
-  <a href="https://www.kylrix.space/sponsor" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.kylrix.space/sponsor">
     <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" />
   </a>
+  <a href="https://discord.gg/hcKPcfMmeM">
+    <img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Kylrix Discord" />
+  </a>
 </p>
 
 ---
 
-## 🏗️ Featured Proof of Work
+## 🌌 Kylrix — Zero-Knowledge Secrets & Persistent Memory for Agents
 
-### 🪐 Agentic Operating Systems & Orchestration
-*   **[tony](https://github.com/nathfavour/tony)** – The ultimate operating system designed natively for autonomous AI agents.
-*   **[polygeist](https://github.com/nathfavour/polygeist)** – A local/enterprise software engineering agentic orchestra designed to chew through codebases like paper.
-*   **[anyisland](https://github.com/nathfavour/anyisland)** – The first agentic, OS-agnostic package manager that orchestrates the decentralized distribution and lifecycle of agentic software.
-*   **[auracrab](https://github.com/nathfavour/auracrab)** – A ubiquitous framework for the agentic era, enabling autonomous "digital butlers" with deep system-level access and reasoning.
-*   **[Opencofounder](https://github.com/nathfavour/Opencofounder)** – Build a solocorn with autonomous AI agent teams.
+Local-first workspace and encrypted secret vault unifying **ideas**, **goals**, **forms**, **flows** (extensions), **secrets**, and **agentic sessions** across web, CLI, IDE, and MCP—with client-side multi-tier key wrapping and free multi-surface sync.
 
-### 🌌 Kylrix Productivity Suite (Unified)
-*A secure, private, agent-integrated ecosystem designed to reclaim digital sovereignty and cognitive flow.*
-*   **[kylrix](https://github.com/nathfavour/kylrix)** – The flagship landing page and central coordinator of the Kylrix suite. Consolidates previously fragmented projects (**note**, **flow**, **vault**, and **connect**) into a single, cohesive productivity experience.
+* **Website & Docs:** [kylrix.space](https://www.kylrix.space) · [kylrix.space/docs](https://www.kylrix.space/docs)
+* **Source:** [github.com/Kylrix/kylrix](https://github.com/Kylrix/kylrix)
+* **Community:** [Join the Discord](https://discord.gg/hcKPcfMmeM)
 
-### ⚡ Systems Languages, R&D & Developer Tools
-*   **[ship](https://github.com/nathfavour/ship)** – The first programming language designed from the ground up to be written, compiled, and maintained by AI agents.
-*   **[openbuidl](https://github.com/nathfavour/openbuidl)** – Traditional hackathons/grant programmes are manual, slow, possibly biased and chase the nearest ephemeral hypes. openbuidl fixes that by being the first truly agentic meritocratic system for high impact open source projects to get short/long term funding and collaboration.
-*   **[keystone-zig](https://github.com/nathfavour/keystone-zig)** – A secure, enclave-based RISC-V TEE framework rewritten in Zig to power agentic operating systems.
-*   **[vibeauracle](https://github.com/nathfavour/vibeauracle)** – A distributed engineering oracle bridging AI reasoning with local system telemetry.
-*   **[autocommiter](https://github.com/nathfavour/autocommiter)** – AI-powered semantic git commit generator, with a high-performance port in Go at **[autocommiter.go](https://github.com/nathfavour/autocommiter.go)**.
-*   **[vish](https://github.com/nathfavour/vish)** – A custom shell environment optimized for "vibe coding," streamlining the interface between the terminal and AI-assisted development.
-*   **[vibetype](https://github.com/nathfavour/vibetype)** – Open source tech centric social media platform built on nostr. Say what’s up. Get zapped.
+---
 
-### 🛡️ Privacy, Security & Blockchain Infrastructure
-*   **[shadowprism](https://github.com/nathfavour/shadowprism)** – A polyglot privacy sidecar and AI agent that aggregates Solana’s top privacy protocols into a unified, agentic interface.
-*   **[poly16duo](https://github.com/nathfavour/poly16duo)** – Zero-allocation, pure-SIMD post-quantum cryptography (PQC) primitive written in Zig and compiled to freestanding WebAssembly for absolute, stateless multi-tenant edge security.
-*   **[TMP](https://github.com/nathfavour/TMP)** – Tendon Message Protocol, a decentralized, schema-driven alternative to SMTP powering Web3 emails and in-app inboxes.
-*   **[settlerengine](https://github.com/nathfavour/settlerengine)** – A high-throughput cryptographic payment engine designed for autonomous settlement and transaction efficiency between agentic entities.
-*   **[settledaddy](https://github.com/nathfavour/settledaddy)** – A developer-first, secure merchant payment gateway ("Stripe, but for crypto").
-*   **[settlerwallet](https://github.com/nathfavour/settlerwallet)** – Autonomous wallet built for the AI agentic commerce era.
-*   **[zDNS](https://github.com/nathfavour/zDNS)** – Networking R&D implementing private, DNS-based device discovery for zero-trust environments.
-*   **[privibase](https://github.com/nathfavour/privibase)** – A self-hostable, Web3-native backend-as-a-service providing a decentralized and private alternative to legacy cloud infrastructures.
-*   **[gobackhome](https://github.com/nathfavour/gobackhome)** – A self-hostable, modern backend-as-a-service (BaaS) and dashboard (**[Gobackhomeui](https://github.com/nathfavour/Gobackhomeui)**) designed to be the only backend you need.
-*   **[zup](https://github.com/nathfavour/zup)** – A self-hostable, modern backend-as-a-service (BaaS) and dashboard (**[Gobackhomeui](https://github.com/nathfavour/Gobackhomeui)**) designed to be the only backend you need.
+## 🏗️ Selected Proof of Work
 
-### 🤖 Specialized AI & Media Systems
-*   **[LingoLens](https://github.com/nathfavour/LingoLens)** – Audio intelligence system designed to detect and analyze accents directly from audio streams.
-*   **[jarvis](https://github.com/nathfavour/jarvis)** – AI-powered personal assistant designed specifically for Gen Z creatives.
-*   **[EADGClub](https://github.com/nathfavour/EADGClub)** – AI-agent-powered autonomous music production and collaboration platform.
-*   **[threader](https://github.com/nathfavour/threader)** – Autonomous marketing agent system optimized for content distribution on Threads.
-*   **[huggchat](https://github.com/nathfavour/huggchat)** – Next-generation communication platform designed for autonomous agent-to-agent interactions.
-*   **[clarigggzOS](https://github.com/nathfavour/clarigggzOS)** – The first AI agent-integrated smart glasses OS, designed for Risc-V architectures.
+* **[auracrab](https://github.com/nathfavour/auracrab)** – Autonomous agentic execution harness with system-level tooling and reasoning.
+* **[polygeist](https://github.com/nathfavour/polygeist)** – Multi-agent orchestration for large-codebase engineering workflows.
+* **[anyisland](https://github.com/nathfavour/anyisland)** – Decentralized, OS-agnostic package and lifecycle manager for agentic software.
+* **[keystone-zig](https://github.com/nathfavour/keystone-zig)** – Enclave-oriented RISC-V TEE security framework implemented in Zig.
+* **[poly16duo](https://github.com/nathfavour/poly16duo)** – Zero-allocation, SIMD-focused post-quantum cryptographic primitives in Zig.
+* **[settlerengine](https://github.com/nathfavour/settlerengine)** – High-throughput settlement and cryptographic payment engine for autonomous agents.
+* **[zup](https://github.com/nathfavour/zup)** – Local-first Nostr client and social platform with discovery beyond follows-only feeds.
+* **[autocommiter](https://github.com/nathfavour/autocommiter)** – Semantic Git commit generator (with a Go implementation at **[autocommiter.go](https://github.com/nathfavour/autocommiter.go)**).
 
 ---
 
@@ -73,23 +45,6 @@
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nathfavour&theme=algolia" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nathfavour&theme=algolia" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://streak-stats.demolab.com?user=nathfavour&theme=vue-dark" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/cards?username=nathfavour&show_icons=true&count_private=true&theme=vue-dark" />
-</p>
-
-<p align="center">
-  <img src="metrics/coding_habits.svg" alt="Coding Habits" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Diversification%20is%20kevlar.&author=nathfavour" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nathfavour" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nathfavour&theme=algolia" alt="Most Commit Language" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/cards?username=nathfavour&show_icons=true&count_private=true&theme=vue-dark" alt="GitHub Stats" />
 </p>
